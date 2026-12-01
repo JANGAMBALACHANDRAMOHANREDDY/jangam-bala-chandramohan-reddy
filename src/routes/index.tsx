@@ -32,7 +32,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-background text-foreground">
+    <div className="portfolio-background relative min-h-screen overflow-x-hidden text-foreground">
       <AuroraBackground />
       <Nav />
       <main>
