@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Premium dark-luxury design system.
+ * Refined light-neutral portfolio design system.
  * All colors in oklch. Never hardcode colors in components.
  */
 
@@ -63,96 +63,89 @@
 
 :root {
   --radius: 1rem;
-  --portfolio-background: oklch(0.12 0.025 258);
+  --portfolio-background: oklch(0.972 0.008 86);
 
-  --background: oklch(0.14 0.021 268);
-  --background-elevated: oklch(0.17 0.024 268);
-  --surface: oklch(0.2 0.026 268);
-  --foreground: oklch(0.97 0.006 268);
+  --background: oklch(0.982 0.006 86);
+  --background-elevated: oklch(0.997 0.003 86);
+  --surface: oklch(0.955 0.009 86);
+  --foreground: oklch(0.22 0.024 257);
 
-  --card: oklch(0.19 0.024 268);
-  --card-foreground: oklch(0.97 0.006 268);
-  --popover: oklch(0.17 0.024 268);
-  --popover-foreground: oklch(0.97 0.006 268);
+  --card: oklch(0.997 0.003 86);
+  --card-foreground: oklch(0.22 0.024 257);
+  --popover: oklch(0.997 0.003 86);
+  --popover-foreground: oklch(0.22 0.024 257);
 
-  --primary: oklch(0.68 0.164 250);
-  --primary-glow: oklch(0.8 0.13 220);
-  --primary-foreground: oklch(0.15 0.02 268);
+  --primary: oklch(0.53 0.15 251);
+  --primary-glow: oklch(0.56 0.105 224);
+  --primary-foreground: oklch(0.99 0.003 86);
 
-  --secondary: oklch(0.62 0.196 305);
-  --secondary-foreground: oklch(0.98 0.004 268);
+  --secondary: oklch(0.55 0.13 304);
+  --secondary-foreground: oklch(0.99 0.003 86);
 
-  --muted: oklch(0.25 0.024 268);
-  --muted-foreground: oklch(0.7 0.024 268);
+  --muted: oklch(0.94 0.008 86);
+  --muted-foreground: oklch(0.45 0.025 257);
 
-  --accent: oklch(0.82 0.15 178);
-  --accent-foreground: oklch(0.15 0.02 268);
+  --accent: oklch(0.56 0.12 176);
+  --accent-foreground: oklch(0.99 0.003 86);
 
-  --destructive: oklch(0.62 0.22 22);
-  --destructive-foreground: oklch(0.98 0.004 268);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.99 0.003 86);
 
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.68 0.164 250);
+  --border: oklch(0.88 0.013 257);
+  --input: oklch(0.89 0.014 257);
+  --ring: oklch(0.53 0.15 251);
 
-  --sidebar: oklch(0.17 0.024 268);
-  --sidebar-foreground: oklch(0.97 0.006 268);
-  --sidebar-primary: oklch(0.68 0.164 250);
-  --sidebar-primary-foreground: oklch(0.15 0.02 268);
-  --sidebar-accent: oklch(0.25 0.024 268);
-  --sidebar-accent-foreground: oklch(0.97 0.006 268);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.68 0.164 250);
+  --sidebar: oklch(0.997 0.003 86);
+  --sidebar-foreground: oklch(0.22 0.024 257);
+  --sidebar-primary: oklch(0.53 0.15 251);
+  --sidebar-primary-foreground: oklch(0.99 0.003 86);
+  --sidebar-accent: oklch(0.94 0.008 86);
+  --sidebar-accent-foreground: oklch(0.22 0.024 257);
+  --sidebar-border: oklch(0.88 0.013 257);
+  --sidebar-ring: oklch(0.53 0.15 251);
 
   --gradient-hero: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
   --gradient-text: linear-gradient(
     100deg,
-    var(--primary-glow) 0%,
-    var(--secondary) 45%,
+    var(--foreground) 0%,
+    var(--primary) 52%,
     var(--accent) 100%
   );
   --gradient-card: linear-gradient(
     160deg,
-    color-mix(in oklab, white 6%, transparent) 0%,
-    color-mix(in oklab, white 1.5%, transparent) 100%
+    color-mix(in oklab, var(--background-elevated) 60%, transparent) 0%,
+    color-mix(in oklab, var(--background-elevated) 25%, transparent) 100%
   );
   --gradient-accent: linear-gradient(120deg, var(--accent) 0%, var(--primary-glow) 100%);
 
-  --shadow-elegant: 0 24px 70px -30px oklch(0 0 0 / 0.75);
-  --shadow-glow: 0 0 0 1px color-mix(in oklab, var(--primary) 25%, transparent),
-    0 18px 60px -22px color-mix(in oklab, var(--primary) 65%, transparent);
+  --shadow-elegant: 0 18px 48px -36px oklch(0.23 0.02 257 / 0.24);
+  --shadow-glow: 0 0 0 1px color-mix(in oklab, var(--primary) 12%, transparent),
+    0 12px 26px -18px color-mix(in oklab, var(--primary) 20%, transparent);
 }
 
 .portfolio-background {
   background-color: var(--portfolio-background);
-  background-image:
-    radial-gradient(
-      ellipse 62% 30% at 50% 8%,
-      color-mix(in oklab, var(--primary) 11%, transparent),
-      transparent 100%
-    ),
-    radial-gradient(
-      ellipse 48% 27% at 100% 38%,
-      color-mix(in oklab, var(--secondary) 7%, transparent),
-      transparent 100%
-    ),
-    radial-gradient(
-      ellipse 54% 28% at 0% 82%,
-      color-mix(in oklab, var(--primary-glow) 6%, transparent),
-      transparent 100%
-    ),
-    linear-gradient(
-      180deg,
-      color-mix(in oklab, var(--portfolio-background) 92%, var(--primary) 8%) 0%,
-      var(--portfolio-background) 42%,
-      color-mix(in oklab, var(--portfolio-background) 96%, var(--primary-glow) 4%) 100%
-    );
-  background-attachment: fixed;
+  background-image: linear-gradient(
+    180deg,
+    var(--background) 0%,
+    var(--portfolio-background) 52%,
+    color-mix(in oklab, var(--portfolio-background) 94%, var(--surface) 6%) 100%
+  );
+  background-attachment: scroll;
   background-repeat: no-repeat;
 }
 
+.portfolio-background > [aria-hidden="true"] {
+  display: none;
+}
+
+.portfolio-background #home > .pointer-events-none,
+.portfolio-background #home .mb-8 > .relative > .absolute {
+  display: none;
+}
+
 .dark {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 @layer base {
